@@ -44,7 +44,7 @@ The **global small business cloud accounting market** is estimated at **$20–25
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[ERPNext (Frappe Accounting)](https://github.com/frappe/erpnext)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social)](https://github.com/frappe/erpnext/stargazers) | Comprehensive open-source ERP featuring full double-entry accounting, multi-company ledgers, automated bank reconciliation, GST/VAT localization, and financial statements. |
 | **[Odoo (Accounting & Invoicing Suite)](https://github.com/odoo/odoo)** | [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social)](https://github.com/odoo/odoo/stargazers) | Modular open-source business suite offering AI-assisted invoice digitization, automated bank feed synchronization, smart reconciliation rules, and localized tax reporting. |
@@ -72,7 +72,7 @@ The **global small business cloud accounting market** is estimated at **$20–25
 | **[Metabase](https://github.com/metabase/metabase)** | [![GitHub Repo stars](https://img.shields.io/github/stars/metabase/metabase?style=social)](https://github.com/metabase/metabase/stargazers) | Open-source business intelligence tool for connecting directly to accounting SQL databases to build custom cash runway, AR aging, and margin dashboards. |
 | **[India Compliance (Frappe / ERPNext)](https://github.com/frappe/india-compliance)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/india-compliance?style=social)](https://github.com/frappe/india-compliance/stargazers) | Open-source Indian GST e-Invoicing (IRN), e-Waybills, and automated GSTR reconciliation inside ERPNext. |
 
-> **Sorting:** By GitHub stars (descending). Star counts are dynamic — badges link to live stargazers pages.
+> **Sorting:** By GitHub_Stars (descending). Stars_Counts are dynamic — badges link to live stargazers pages.
 
 ---
 
